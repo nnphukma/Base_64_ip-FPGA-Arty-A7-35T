@@ -1,0 +1,52 @@
+# ==============================================================================
+# .gitignore for Custom IP: base64_ip (Vivado 2025.2 Manage IP / IP Repo)
+# ==============================================================================
+
+# Vivado temporary & runtime directories
+.Xil/
+ip_user_files/
+dfx_runtime.txt
+
+# Manage IP generated/cache directories (keep managed_ip_project.xpr)
+managed_ip_project/.Xil/
+managed_ip_project/*.cache/
+managed_ip_project/*.gen/
+managed_ip_project/*.hw/
+managed_ip_project/*.ip_user_files/
+managed_ip_project/*.runs/
+managed_ip_project/*.sim/
+managed_ip_project/*.tmp/
+managed_ip_project/dfx_runtime.txt
+
+# Temporary Edit IP project directories created by IP Packager
+ip_repo/edit_*
+**/edit_*_v*.xpr
+**/edit_*_v*.cache/
+**/edit_*_v*.gen/
+**/edit_*_v*.hw/
+**/edit_*_v*.ip_user_files/
+**/edit_*_v*.runs/
+**/edit_*_v*.sim/
+**/edit_*_v*.srcs/
+
+# Vivado logs, journals, checkpoints & webtalk
+*.jou
+*.log
+*.str
+*.dmp
+*.dcp
+*.pb
+*.wdb
+*.backup.*
+vivado*.jou
+vivado*.log
+vivado_pid*.str
+webtalk*
+usage_statistics_webtalk.*
+
+# OS / Editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
