@@ -1,0 +1,77 @@
+# ==============================================================================
+# .gitignore for MicroBlaze SoC + Vitis 2025.2 Project: Base64_ip_MicroBlaze
+# Keeps:
+#   - Vivado: *.xpr, design_1.bd, pin.xdc, design_1_wrapper.v, design_1_wrapper.xsa
+#   - Vitis : Vitis_WS/base64_app/src/* (main.c, base64_driver.h, CMake, lscript.ld)
+#             and Vitis_WS/base64_app/vitis-comp.json
+# ==============================================================================
+
+# --- Vivado runtime, cache, synth/impl runs & simulation ---
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.tmp/
+dfx_runtime.txt
+
+# Ignore all generated IP products in *.gen, EXCEPT design_1_wrapper.v needed by .xpr
+Base64_ip_MicroBlaze.gen/*
+!Base64_ip_MicroBlaze.gen/sources_1/
+Base64_ip_MicroBlaze.gen/sources_1/*
+!Base64_ip_MicroBlaze.gen/sources_1/bd/
+Base64_ip_MicroBlaze.gen/sources_1/bd/*
+!Base64_ip_MicroBlaze.gen/sources_1/bd/design_1/
+Base64_ip_MicroBlaze.gen/sources_1/bd/design_1/*
+!Base64_ip_MicroBlaze.gen/sources_1/bd/design_1/hdl/
+Base64_ip_MicroBlaze.gen/sources_1/bd/design_1/hdl/*
+!Base64_ip_MicroBlaze.gen/sources_1/bd/design_1/hdl/design_1_wrapper.v
+
+# Vivado logs, journals, checkpoints & binary outputs (keep design_1_wrapper.xsa)
+*.jou
+*.log
+*.str
+*.dmp
+*.dcp
+*.pb
+*.wdb
+*.bit
+*.bin
+*.mcs
+*.pdi
+*.backup.*
+vivado*.jou
+vivado*.log
+vivado_pid*.str
+webtalk*
+usage_statistics_webtalk.*
+
+# --- Vitis 2025.2 Unified IDE workspace artifacts ---
+# Platform & BSP can be cleanly regenerated from design_1_wrapper.xsa
+Vitis_WS/_ide/
+Vitis_WS/.rigel_lopper/
+Vitis_WS/base64_platform/
+Vitis_WS/.vitisWorkspace.json
+
+# Vitis application build artifacts & IDE/clangd caches
+Vitis_WS/**/build/
+Vitis_WS/**/_ide/
+Vitis_WS/**/logs/
+Vitis_WS/**/.compile_commands/
+Vitis_WS/**/compile_commands.json
+Vitis_WS/**/.clangd
+*.o
+*.obj
+*.d
+*.a
+*.elf
+*.elf.size
+*.lock
+
+# OS / Editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
