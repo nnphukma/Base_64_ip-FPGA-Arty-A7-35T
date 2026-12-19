@@ -1,0 +1,53 @@
+# ==============================================================================
+# .gitignore for AXI VIP Verification Project: Base64_ip_Verification (Vivado 2025.2)
+# Keeps: *.xpr, *.srcs/ (design_1.bd, base64_ip_tb.sv), design_1_wrapper.v, *.wcfg
+# ==============================================================================
+
+# Vivado runtime & cache directories
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.tmp/
+dfx_runtime.txt
+
+# Ignore all generated IP products in *.gen, EXCEPT design_1_wrapper.v needed by .xpr
+Base64_ip_Verification.gen/*
+!Base64_ip_Verification.gen/sources_1/
+Base64_ip_Verification.gen/sources_1/*
+!Base64_ip_Verification.gen/sources_1/bd/
+Base64_ip_Verification.gen/sources_1/bd/*
+!Base64_ip_Verification.gen/sources_1/bd/design_1/
+Base64_ip_Verification.gen/sources_1/bd/design_1/*
+!Base64_ip_Verification.gen/sources_1/bd/design_1/hdl/
+Base64_ip_Verification.gen/sources_1/bd/design_1/hdl/*
+!Base64_ip_Verification.gen/sources_1/bd/design_1/hdl/design_1_wrapper.v
+
+# Vivado logs, journals, checkpoints & waveform databases (keep *.wcfg)
+*.jou
+*.log
+*.str
+*.dmp
+*.dcp
+*.pb
+*.wdb
+*.vcd
+*.backup.*
+vivado*.jou
+vivado*.log
+vivado_pid*.str
+xsim*.jou
+xsim*.log
+xvlog*.log
+xelab*.log
+webtalk*
+usage_statistics_webtalk.*
+
+# OS / Editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
