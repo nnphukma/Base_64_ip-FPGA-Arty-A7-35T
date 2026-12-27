@@ -6,12 +6,25 @@
 ![Interface](https://img.shields.io/badge/Bus-AXI4--Lite%2032--bit-purple)
 ![Standard](https://img.shields.io/badge/Standard-RFC%204648-informational)
 ![Verification](https://img.shields.io/badge/Tests-15%2F15%20PASS-brightgreen)
+[![YouTube Demo](https://img.shields.io/badge/YouTube-Demo%20Video-red?logo=youtube)](https://www.youtube.com/watch?v=-AyKWjAStWI)
 
 Thiết kế, đóng gói, kiểm chứng mô phỏng và triển khai thực tế lõi tăng tốc phần cứng **Base64 Encoder/Decoder IP (`base64_ip`)** giao tiếp chuẩn **AMBA AXI4-Lite** tích hợp với vi xử lý mềm **MicroBlaze** trên kit FPGA **Digilent Arty A7-35T**.
 
 > **Học phần:** Thiết kế Hệ thống Nhúng — Khoa Điện tử - Vi mạch, Học viện Kỹ thuật Mật mã (KMA)  
 > **Sinh viên thực hiện:** Nguyễn Ngọc Phú (`DT070235`)  
 > **Giảng viên hướng dẫn:** ThS. Nguyễn Thanh Ngọc
+
+---
+
+## Video Demo (Testbench XSim & Thực nghiệm MicroBlaze UART)
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=-AyKWjAStWI" target="_blank">
+    <img src="https://img.youtube.com/vi/-AyKWjAStWI/maxresdefault.jpg" alt="Demo Base64 IP on FPGA Arty A7-35T" width="760" />
+  </a>
+  <br/>
+  <em>Nhấn vào ảnh để xem video demo đầy đủ trên YouTube (AXI VIP Testbench → XSim 15/15 PASS → Triển khai MicroBlaze & Serial Monitor 115200 bps trên Arty A7-35T)</em>
+</p>
 
 ---
 
