@@ -23,7 +23,7 @@ Thiết kế, đóng gói, kiểm chứng mô phỏng và triển khai thực t�
     <img src="https://img.youtube.com/vi/-AyKWjAStWI/maxresdefault.jpg" alt="Demo Base64 IP on FPGA Arty A7-35T" width="760" />
   </a>
   <br/>
-  <em>Nhấn vào ảnh để xem video demo đầy đủ trên YouTube (AXI VIP Testbench → XSim 15/15 PASS → Triển khai MicroBlaze & Serial Monitor 115200 bps trên Arty A7-35T)</em>
+  <em>YouTube (AXI VIP Testbench → XSim → Triển khai MicroBlaze & Serial Monitor 115200 bps trên Arty A7-35T)</em>
 </p>
 
 ---
